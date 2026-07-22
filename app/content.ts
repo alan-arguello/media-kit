@@ -398,7 +398,7 @@ export const contentByLocale = {
           id: "diamond",
           name: "Diamond",
           role: "Lead partner",
-          price: "USD 8,500",
+          price: "USD 9,500",
           description: "The most visible integration before, during and after the Summit.",
           benefits: [
             "Everything in Platinum",
@@ -832,7 +832,7 @@ export const contentByLocale = {
           id: "diamond",
           name: "Diamond",
           role: "Partner principal",
-          price: "USD 8,500",
+          price: "USD 9,500",
           description: "La integración más visible antes, durante y después del Summit.",
           benefits: [
             "Todo lo incluido en Platinum",
