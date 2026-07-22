@@ -156,8 +156,8 @@ export const contentByLocale = {
           label: "newsletter views since its 2026 launch",
         },
         {
-          value: "31.4K",
-          label: "organic YouTube views from two recent event conversations",
+          value: "114K+",
+          label: "organic YouTube views across three founder-led conversations",
         },
         {
           value: "515K",
@@ -298,7 +298,7 @@ export const contentByLocale = {
       },
       videosTitle: "Recent conversations continue to travel organically.",
       videosDescription:
-        "Two long-form videos from recent events at the Consulate General of Colombia in San Francisco have accumulated more than 31,000 organic views.",
+        "Three long-form conversations from our broader event ecosystem have accumulated more than 114,000 organic views.",
       videos: [
         {
           title: "AI will change everything",
@@ -314,6 +314,14 @@ export const contentByLocale = {
           metric: "17.9K organic views",
           image: "/images/fireside-ai-native.jpg",
           href: "https://youtu.be/7o-HosLvLr8",
+          action: "Watch on YouTube",
+        },
+        {
+          title: "10 business lessons from a Shark Tank investor",
+          context: "Alex Torrenegra at a previous summit",
+          metric: "83K organic views",
+          embedUrl: "https://www.youtube-nocookie.com/embed/Y1C-jNZt9nI?start=122",
+          href: "https://www.youtube.com/watch?v=Y1C-jNZt9nI&t=122s",
           action: "Watch on YouTube",
         },
       ],
@@ -590,8 +598,8 @@ export const contentByLocale = {
           label: "vistas del newsletter desde su lanzamiento en 2026",
         },
         {
-          value: "31.4K",
-          label: "vistas orgánicas en YouTube de dos conversaciones recientes",
+          value: "114K+",
+          label: "vistas orgánicas en YouTube en tres conversaciones lideradas por founders",
         },
         {
           value: "515K",
@@ -732,7 +740,7 @@ export const contentByLocale = {
       },
       videosTitle: "Las conversaciones recientes siguen viajando de forma orgánica.",
       videosDescription:
-        "Dos videos largos de eventos recientes en el Consulado General de Colombia en San Francisco acumulan más de 31,000 vistas orgánicas.",
+        "Tres conversaciones largas de nuestro ecosistema de eventos acumulan más de 114,000 vistas orgánicas.",
       videos: [
         {
           title: "La IA cambiará todo",
@@ -748,6 +756,14 @@ export const contentByLocale = {
           metric: "17.9K vistas orgánicas",
           image: "/images/fireside-ai-native.jpg",
           href: "https://youtu.be/7o-HosLvLr8",
+          action: "Ver en YouTube",
+        },
+        {
+          title: "10 lecciones de negocios de un inversionista de Shark Tank",
+          context: "Alex Torrenegra en un summit anterior",
+          metric: "83K vistas orgánicas",
+          embedUrl: "https://www.youtube-nocookie.com/embed/Y1C-jNZt9nI?start=122",
+          href: "https://www.youtube.com/watch?v=Y1C-jNZt9nI&t=122s",
           action: "Ver en YouTube",
         },
       ],

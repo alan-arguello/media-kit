@@ -284,34 +284,43 @@ export function PartnerPage({ content }: { content: PartnerPageContent }) {
 
         <div className="proof-grid">
           {content.proof.videos.map((event) => (
-            <a
+            <article
               className="video-story"
-              href={event.href}
               key={event.href}
-              target="_blank"
-              rel="noreferrer"
             >
               <div className="video-image">
-                <Image
-                  src={event.image}
-                  alt={event.title}
-                  fill
-                  sizes="(max-width: 760px) 100vw, 50vw"
-                />
-                <span className="play-button" aria-hidden="true">
-                  <Play size={19} fill="currentColor" />
-                </span>
+                {"embedUrl" in event ? (
+                  <iframe
+                    src={event.embedUrl}
+                    title={event.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                ) : (
+                  <>
+                    <Image
+                      src={event.image}
+                      alt={event.title}
+                      fill
+                      sizes="(max-width: 760px) 100vw, 50vw"
+                    />
+                    <span className="play-button" aria-hidden="true">
+                      <Play size={19} fill="currentColor" />
+                    </span>
+                  </>
+                )}
               </div>
               <div className="video-copy">
                 <span>{event.metric}</span>
                 <h3>{event.title}</h3>
                 <p>{event.context}</p>
-                <div>
+                <a href={event.href} target="_blank" rel="noreferrer">
                   {event.action}
                   <ArrowUpRight aria-hidden="true" size={16} />
-                </div>
+                </a>
               </div>
-            </a>
+            </article>
           ))}
         </div>
 
